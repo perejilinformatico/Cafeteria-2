@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --color-botones: rgb(78, 39, 2);
+}
+
+html {
+    margin: 0;
+    height: 150%;
+}
+body {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to top, rgb(165, 86, 13), rgb(252, 143, 0));
+    margin-top: 90px;
+    display: flex;
+    justify-items: center;
+    justify-content: center;
+    align-items: center;
+}
+div {
+    background: linear-gradient(to top, rgb(165, 86, 13), rgb(252, 143, 0));
+    border: solid rgb(216, 174, 60) 3px;
+    height: 550px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+}
+button {
+    font-family: "Poppins", sans-serif;
+    background-color: linear-gradient(to top, rgb(165, 86, 13), rgb(252, 143, 0));;
+    border-radius: 20px;
+    border: none;
+    background-color: var(--color-botones);
+}
+button:hover {
+    background-color: rgb(223, 148, 78);
+    cursor: pointer;
+}
+input {
+    background-color: black;
+    height: 20px;
+    width: 100px;
+    border-radius: 5px;
+    border: none;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
